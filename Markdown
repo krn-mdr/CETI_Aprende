@@ -1,0 +1,19 @@
+# CETI Aprende
+
+Aplicación de consola desarrollada en lenguaje C para apoyar a los estudiantes del CETI Colomos mediante la consulta de materiales de estudio organizados por materia.
+
+## Metodología de trabajo
+* **Marco ágil:** Scrumban (`Backlog` -> `Ready` -> `In Progress` -> `QA / Review` -> `Done`, límite `WIP = 4`).
+* **Herramienta:** GitHub (Projects, Issues y Pull Requests).
+
+## Estructura del proyecto
+* `CETI_aprende.dev`: Archivo de proyecto Dev-C++.
+* `CETI_aprende.h` y `ceti_aprende.c`: Estructuras de datos, registro e inicio de sesión de estudiantes.
+* `admin.h` y `admin.c`: Módulo de acceso y gestión de administrador.
+* `main.c`: Menú principal, interfaz de consola y catálogo de materias.
+
+## Equipo de desarrollo
+* **Valeria Hernández** — Product Owner / Flow Manager
+* **Carlos Huacuz** — Agile Facilitator / Scrum Master
+* **Diego Barajas** — Lead Developer / Backend
+* **Karen Medrano** — Frontend & QA Specialist
